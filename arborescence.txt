@@ -1,0 +1,20 @@
+tp5-opendata/
+├── src/
+│   ├── app.module.ts         # Module racine
+│   ├── main.ts               # Bootstrap de l’app (avec PORT Clever Cloud)
+│   ├── data/
+│   │   └── dataset.json      # Données OpenData chargées au démarrage
+│   ├── items/
+│   │   ├── items.module.ts   # Module Items
+│   │   ├── items.service.ts  # Service : logique métier
+│   │   ├── items.controller.ts # Controller : routes REST
+│   │   ├── item.interface.ts # Interface TS pour typer les données
+│   │   └── dto/
+│   │       └── create-item.dto.ts
+├── test/
+│   └── app.e2e.spec.ts       # Tests e2e avec Supertest
+├── package.json              # Scripts adaptés Clever Cloud
+├── tsconfig.json
+├── tsconfig.build.json
+├── nest-cli.json
+└── README.md
